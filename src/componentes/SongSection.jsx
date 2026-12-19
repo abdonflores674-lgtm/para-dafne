@@ -1,6 +1,7 @@
-
 import { useRef, useState } from 'react'
 import '../styles/SongSection.css'
+
+const base = import.meta.env.BASE_URL
 
 function SongSection() {
   const audioRef = useRef(null)
@@ -67,7 +68,7 @@ function SongSection() {
 
         <div className="song-illustration">
           <img
-            src="/fotos/peter-gwen.jpg"
+            src={`${base}fotos/peter-gwen.jpg`}
             alt="Ilustración de Spider-Man y Gwen"
           />
 
@@ -92,7 +93,7 @@ function SongSection() {
 
           <audio
             ref={audioRef}
-            src="/nuestra-cancion.mp3"
+            src={`${base}nuestra-cancion.mp3`}
             preload="metadata"
             onTimeUpdate={() =>
               setCurrentTime(audioRef.current.currentTime)
@@ -198,17 +199,17 @@ function SongSection() {
           <div className="photo-collage">
 
             <div className="polaroid polaroid-one">
-              <img src="/fotos/recuerdo1.jpg" alt="Nuestro recuerdo 1" />
+              <img src={`${base}fotos/recuerdo1.jpg`} alt="Nuestro recuerdo 1" />
               <span>Un momento especial ❤️</span>
             </div>
 
             <div className="polaroid polaroid-two">
-              <img src="/fotos/recuerdo2.jpg" alt="Nuestro recuerdo 2" />
+              <img src={`${base}fotos/recuerdo2.jpg`} alt="Nuestro recuerdo 2" />
               <span>De esos que no se olvidan</span>
             </div>
 
             <div className="polaroid polaroid-three">
-              <img src="/fotos/recuerdo3.jpg" alt="Nuestro recuerdo 3" />
+              <img src={`${base}fotos/recuerdo3.jpg`} alt="Nuestro recuerdo 3" />
               <span>Mi parte favorita de la historia</span>
             </div>
 
