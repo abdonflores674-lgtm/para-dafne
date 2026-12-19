@@ -1,34 +1,35 @@
-
 import "../styles/Gallery.css";
+
+const base = import.meta.env.BASE_URL;
 
 const photos = [
   {
-    src: "/fotos/foto1.jpg",
+    src: `${base}fotos/foto1.jpg`,
     title: "Un recuerdo especial",
     description: "Un momento que siempre llevaré conmigo."
   },
   {
-    src: "/fotos/foto2.jpg",
+    src: `${base}fotos/foto2.jpg`,
     title: "Nuestras aventuras",
     description: "Cada salida contigo se vuelve especial."
   },
   {
-    src: "/fotos/foto3.jpg",
+    src: `${base}fotos/foto3.jpg`,
     title: "Así te veo",
     description: "Una de mis fotografías favoritas."
   },
   {
-    src: "/fotos/foto4.jpg",
+    src: `${base}fotos/foto4.jpg`,
     title: "Nuestro 2026",
     description: "Un año lleno de recuerdos."
   },
   {
-    src: "/fotos/foto5.jpg",
+    src: `${base}fotos/foto5.jpg`,
     title: "Momentos espontáneos",
     description: "De esos instantes que no se planean."
   },
   {
-    src: "/fotos/foto6.jpg",
+    src: `${base}fotos/foto6.jpg`,
     title: "Un presente contigo",
     description: "Y muchos recuerdos más por crear."
   }
