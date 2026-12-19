@@ -1,15 +1,16 @@
-
 import "../styles/SpecialPlace.css";
+
+const base = import.meta.env.BASE_URL;
 
 function SpecialPlace() {
   return (
     <section className="special-place" id="lugar-especial">
-        <img
-  src="/fotos/marco-rosas.png"
-  className="special-place-roses"
-  alt=""
-  aria-hidden="true"
-/>
+      <img
+        src={`${base}fotos/marco-rosas.png`}
+        className="special-place-roses"
+        alt=""
+        aria-hidden="true"
+      />
       <div className="special-place-content">
         <span className="special-place-subtitle">
           HAY LUGARES QUE GUARDAN HISTORIAS
