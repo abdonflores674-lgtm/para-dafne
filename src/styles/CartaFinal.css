@@ -1,0 +1,346 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap');
+
+.carta-final-section {
+  padding: 100px 20px 120px;
+  text-align: center;
+  background: radial-gradient(ellipse at center, #60404a 0%, #281b25 75%);
+  color: #f5e9d5;
+  overflow: visible;
+}
+
+.carta-etiqueta {
+  color: #c7a16d;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 18px;
+}
+
+.carta-final-section h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: normal;
+  margin-bottom: 18px;
+}
+
+.carta-intro {
+  color: #d9c5ae;
+  margin-bottom: 55px;
+  line-height: 1.7;
+}
+
+.sobre {
+  position: relative;
+  width: min(92%, 560px);
+  height: 310px;
+  margin: 0 auto 35px;
+  background: #c9a878;
+  border-radius: 5px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  perspective: 1000px;
+  overflow: visible;
+  transition: height 0.8s ease;
+}
+
+.sobre-interior {
+  position: absolute;
+  inset: 0;
+  background: #ead9b9;
+  border-radius: 5px;
+}
+
+.carta-papel {
+  position: absolute;
+  z-index: 2;
+  left: 4%;
+  width: 92%;
+  height: 270px;
+  bottom: 12px;
+  padding: 30px 35px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  background: #f4e8d1;
+  color: #593b32;
+  text-align: left;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  border: 1px solid #d8c29e;
+  transition: all 0.9s ease;
+}
+
+.carta-papel h3 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 32px;
+  font-weight: normal;
+  margin: 15px 0;
+}
+
+.carta-papel p {
+  font-family: 'Dancing Script', cursive;
+  font-size: 22px;
+  line-height: 1.65;
+  margin-bottom: 16px;
+}
+
+.carta-papel .carta-fecha {
+  font-family: Georgia, serif;
+  font-size: 12px;
+  font-style: italic;
+  text-align: right;
+}
+
+.carta-despedida {
+  margin-top: 25px;
+}
+
+.sobre-solapa {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  background: #b78e5e;
+  clip-path: polygon(0 0, 100% 0, 50% 58%);
+  transform-origin: top;
+  transition: transform 0.8s ease;
+}
+
+.sobre-sello {
+  position: absolute;
+  z-index: 4;
+  top: 43%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #762e40;
+  color: #f5dfbd;
+  font-size: 24px;
+  transition: opacity 0.4s ease;
+}
+
+/* CARTA ABIERTA */
+
+.sobre-abierto {
+  height: 570px;
+}
+
+.sobre-abierto .carta-papel {
+  z-index: 6;
+  top: 0;
+  bottom: auto;
+  height: 540px;
+  transform: none;
+  overflow-y: auto;
+  transition-delay: 0.45s;
+}
+
+.sobre-abierto .sobre-solapa {
+  transform: rotateX(180deg);
+  z-index: 1;
+}
+
+.sobre-abierto .sobre-sello {
+  opacity: 0;
+}
+
+/* DESTELLOS DORADOS */
+
+.destellos {
+  position: absolute;
+  inset: -45px;
+  z-index: 8;
+  pointer-events: none;
+  overflow: visible;
+  opacity: 0;
+}
+
+.sobre-abierto .destellos {
+  animation: aparecerDestellos 1.2s ease forwards;
+}
+
+.destellos span {
+  position: absolute;
+  color: #ffe5a0;
+  font-size: 27px;
+  text-shadow: 0 0 8px #ffd36e, 0 0 20px #d99a37;
+  animation: chispa 1.8s ease-in-out infinite;
+}
+
+.destellos span:nth-child(1) {
+  left: 8%;
+  top: 15%;
+}
+
+.destellos span:nth-child(2) {
+  right: 10%;
+  top: 12%;
+  animation-delay: 0.3s;
+}
+
+.destellos span:nth-child(3) {
+  left: 2%;
+  bottom: 20%;
+  animation-delay: 0.6s;
+}
+
+.destellos span:nth-child(4) {
+  right: 3%;
+  bottom: 18%;
+  animation-delay: 0.9s;
+}
+
+.destellos span:nth-child(5) {
+  left: 48%;
+  top: -8%;
+  animation-delay: 0.4s;
+}
+
+@keyframes aparecerDestellos {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes chispa {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.6) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.3) rotate(45deg);
+  }
+}
+
+.boton-carta {
+  padding: 15px 30px;
+  border: 1px solid #c7a16d;
+  background: transparent;
+  color: #f5e9d5;
+  font-family: Georgia, serif;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.boton-carta:hover {
+  background: #762e40;
+}
+
+.carta-pie {
+  margin-top: 35px;
+  color: #cdb6a1;
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .sobre {
+    width: 94%;
+    height: 280px;
+  }
+
+  .sobre-abierto {
+    height: 620px;
+  }
+
+  .sobre-abierto .carta-papel {
+    height: 590px;
+    padding: 22px;
+  }
+
+  .carta-papel h3 {
+    font-size: 28px;
+  }
+
+  .carta-papel p {
+    font-size: 20px;
+  }
+}
+/* GRAN CIERRE DEL ANIVERSARIO */
+
+.final-aniversario {
+  margin: 130px auto 20px;
+  padding: 35px 15px;
+  text-align: center;
+}
+
+.final-aniversario h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(42px, 7vw, 76px);
+  font-weight: 700;
+  color: #f4d9a6;
+  text-shadow: 0 0 15px rgba(226, 176, 104, 0.35);
+  margin-bottom: 45px;
+  animation: aparecerFinal 1.5s ease both;
+}
+
+.gatitos {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 35px;
+  margin: 20px auto 30px;
+}
+
+.gatito {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gato-negro,
+.gato-blanco {
+  font-size: clamp(75px, 12vw, 115px);
+  display: block;
+  filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.25));
+  animation: movimientoGatito 3s ease-in-out infinite;
+}
+
+.gato-blanco {
+  animation-delay: 0.5s;
+}
+
+.corazon-gatito {
+  color: #f1a2ae;
+  font-size: 28px;
+  margin-bottom: -5px;
+  animation: latido 1.3s ease-in-out infinite;
+  text-shadow: 0 0 12px rgba(255, 160, 180, 0.6);
+}
+
+.final-aniversario p {
+  font-family: 'Dancing Script', cursive;
+  font-size: 25px;
+  color: #e8cbb8;
+  margin-top: 25px;
+}
+
+@keyframes movimientoGatito {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes latido {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+}
+
+@keyframes aparecerFinal {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

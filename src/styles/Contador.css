@@ -1,0 +1,68 @@
+.contador-section {
+  padding: 100px 20px;
+  text-align: center;
+  background: #f5eee3;
+  color: #54212e;
+}
+
+.contador-etiqueta,
+.carta-etiqueta {
+  color: #a47b43;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-bottom: 18px;
+}
+
+.contador-section h2,
+.carta-final-section h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: normal;
+  margin-bottom: 18px;
+}
+
+.contador-frase {
+  max-width: 520px;
+  margin: 0 auto 42px;
+  line-height: 1.8;
+  color: #76545a;
+}
+
+.contador-reloj {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.contador-numero {
+  min-width: 105px;
+  padding: 22px 16px;
+  border: 1px solid #c5a675;
+  background: rgba(255, 255, 255, 0.45);
+  border-radius: 5px;
+}
+
+.contador-numero strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 38px;
+  font-weight: normal;
+  color: #762e40;
+  font-variant-numeric: tabular-nums;
+}
+
+.contador-numero span {
+  display: block;
+  margin-top: 8px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #9b7951;
+}
+
+.contador-pie {
+  margin-top: 35px;
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #8d6870;
+}

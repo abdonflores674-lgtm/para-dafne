@@ -1,0 +1,84 @@
+
+.timeline-section {
+  padding: 110px 8%;
+  background: #f5eee6;
+  color: #49332f;
+}
+
+.timeline-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 75px;
+}
+
+.timeline-heading span {
+  color: #986c68;
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+.timeline-heading h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: normal;
+  margin: 18px 0;
+}
+
+.timeline-heading p {
+  color: #806d66;
+  line-height: 1.8;
+}
+
+.timeline {
+  max-width: 850px;
+  margin: auto;
+  position: relative;
+}
+
+.timeline-card {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 25px;
+  padding: 30px 0;
+  border-bottom: 1px solid #dfd0c5;
+}
+
+.timeline-number {
+  color: #a77976;
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.timeline-year {
+  color: #a77976;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.timeline-content h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  margin: 12px 0;
+}
+
+.timeline-content p {
+  color: #77635d;
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  .timeline-section {
+    padding: 75px 7%;
+  }
+
+  .timeline-card {
+    grid-template-columns: 40px 1fr;
+    gap: 12px;
+  }
+
+  .timeline-content h3 {
+    font-size: 21px;
+  }
+}
